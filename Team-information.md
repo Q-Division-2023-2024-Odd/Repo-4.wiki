@@ -49,6 +49,7 @@
 * Image: Link URL
 * Name: Aarzoo chikkodi
 * Address: mehboob nagar dharwad
+* Email: 01fe23bcs276@kletech.ac.in
 * Interests: playing video games
 * Special skill: dancing
 * GitHub: Link profile URL
