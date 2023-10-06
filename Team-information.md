@@ -14,7 +14,7 @@
 
 ***
 ## **Student 2**:
-* Image: 
+* Image: https://avatars.githubusercontent.com/u/146434424?v=4
 * Name: Subramanya AT
 * Address: Tollnaka Dharwad
 * Email: 01fe23bcs279@kletech.ac.in
