@@ -15,41 +15,42 @@
 ***
 ## **Student 2**:
 * Image: Link URL
-* Name: Your name
-* Address: Your Address
-* Email: Your Email
-* Interests: Your interests
-* Special skills: Your skills
-* GitHub: Link profile URL
+* Name: Subramanya AT
+* Address: Tollnaka Dharwad
+* Email: 01fe23bcs279@kletech.ac.in
+* Interests: Watching movies
+* Special skills: 
+* GitHub: 
 * LinkedIn:  Link profile URL
 
 ***
 ## **Student 3**:
 * Image: Link URL
-* Name: Your name
-* Address: Your Address
-* Email: Your Email
-* Interests: Your interests
-* Special skills: Your skills
+* Name: Laxmi Madiwalar
+* Address: Adarsh nagar chikodi, Belagavi
+* Email: 01fe23bcs275@kletech.ac.in
+* Interests: Watching CID
+* Special skills: Anchoring
 * GitHub: Link profile URL
 * LinkedIn:  Link profile URL
 
 ## **Student 4**:
 * Image: Link URL
-* Name: Your name
-* Address: Your Address
-* Email: Your Email
-* Interests: Your interests
+* Name: Khushi Tavakari
+* Address: ShahuNagar Belagavi
+* Email: 01fe23bec280@kletech.ac.in
+* Interests: watching webseries
 * Special skills: Your skills
 * GitHub: Link profile URL
 * LinkedIn:  Link profile URL
+
+
 ## **Student 5**:
 * Image: Link URL
-* Name: Your name
-* Address: Your Address
-* Email: Your Email
-* Interests: Your interests
-* Special skills: Your skills
+* Name: Aarzoo chikkodi
+* Address: mehboob nagar dharwad
+* Interests: playing video games
+* Special skill: dancing
 * GitHub: Link profile URL
 * LinkedIn:  Link profile URL
 
