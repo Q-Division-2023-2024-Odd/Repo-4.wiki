@@ -6,7 +6,7 @@
 
 * Name: Sumanth Suresh Shet 
 * Address:RAMANBAIL SIRSI NEAR AUTO 
-* Email: Your Email
+* Email:01fe23bcs280@kletech.ac.in
 * Interests: Drawing 
 * Special skills: Drawing 
 * GitHub: https://GitHub.com/ShetSum
