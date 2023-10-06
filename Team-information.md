@@ -4,7 +4,7 @@
 * Image:
 ![image](https://github.com/Q-Division-2023-2024-Odd/Repo-4/assets/146318549/fa29246d-e660-4c04-b684-cfd38e5fbcdb)
 
-* Name: Sumanth Suresh Shet 
+* |Name:|Sumanth Suresh Shet| 
 * Address:RAMANBAIL SIRSI NEAR AUTO 
 * Email:01fe23bcs280@kletech.ac.in
 * Interests: Drawing 
