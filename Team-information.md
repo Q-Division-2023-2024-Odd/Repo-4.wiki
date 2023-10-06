@@ -10,7 +10,7 @@
 * Interests: Drawing
 * Special skills: Drawing 
 * GitHub: https://GitHub.com/ShetSum
-* LinkedIn:  Not applicable 
+* LinkedIn: NA
 
 ***
 ## **Student 2**:
@@ -19,9 +19,9 @@
 * Address: Tollnaka Dharwad
 * Email: 01fe23bcs279@kletech.ac.in
 * Interests: Watching movies
-* Special skills: 
-* GitHub: 
-* LinkedIn:  Link profile URL
+* Special skills: Drawing
+* GitHub: http://Github.com/SubramanyaAT
+* LinkedIn:  NA
 
 ***
 ## **Student 3**:
@@ -31,8 +31,8 @@
 * Email: 01fe23bcs275@kletech.ac.in
 * Interests: Watching CID
 * Special skills: Anchoring
-* GitHub: Link profile URL
-* LinkedIn:  Link profile URL
+* GitHub: http://Github.com/Laxmiiiii23
+* LinkedIn:  NA
 
 ## **Student 4**:
 * Image: Link URL
@@ -41,8 +41,8 @@
 * Email: 01fe23bec280@kletech.ac.in
 * Interests: watching webseries
 * Special skills: Your skills
-* GitHub: Link profile URL
-* LinkedIn:  Link profile URL
+* GitHub: http://Github.com/Khushhii09
+* LinkedIn:  NA
 
 
 ## **Student 5**:
@@ -52,6 +52,6 @@
 * Email: 01fe23bcs276@kletech.ac.in
 * Interests: playing video games
 * Special skill: dancing
-* GitHub: Link profile URL
-* LinkedIn:  Link profile URL
+* GitHub: http://Github.com/Aarzoochikkodi
+* LinkedIn:  NA
 
