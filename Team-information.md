@@ -1,6 +1,7 @@
 |BIODATA|
 
 |Image:|![image](https://github.com/Q-Division-2023-2024-Odd/Repo-4/assets/146318549/fa29246d-e660-4c04-b684-cfd38e5fbcdb)|
+|------|------------------------------------------------------------------------------------------------------------------|
 |Name:|Sumanth Suresh Shet|
 |Address:|RAMANBAIL SIRSI NEAR AUTO|
 |Email:|01fe23bcs280@kletech.ac.in|
@@ -11,6 +12,7 @@
 
 
 |Image:|https://avatars.githubusercontent.com/u/146434424?v=4|
+|------|-----------------------------------------------------|
 |Name:|Subramanya AT|
 |Address:|Tollnaka Dharwad|
 |Email:|01fe23bcs279@kletech.ac.in|
@@ -21,6 +23,7 @@
 
 
 |Image:|Your Image|
+|------|----------|
 |Name:|Laxmi Madiwalar|
 |Address:|Adarsh nagar chikodi, Belagavi|
 |Email:|01fe23bcs275@kletech.ac.in|
@@ -31,6 +34,7 @@
 
 
 |Image:|Your Image|
+|------|----------|
 |Name:|Khushi Tavakari|
 |Address:|ShahuNagar Belagavi|
 |Email:|01fe23bec280@kletech.ac.in|
@@ -41,6 +45,7 @@
 
 
 |Image:|Your Image|
+|------|----------|
 |Name:|Aarzoo Chikkodi|
 |Address:|Mehboob Nagar Dharwad|
 |Email:|01fe23bcs276@kletech.ac.in|
