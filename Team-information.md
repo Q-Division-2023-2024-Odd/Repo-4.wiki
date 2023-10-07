@@ -19,8 +19,8 @@
 * Address: Tollnaka Dharwad
 * Email: 01fe23bcs279@kletech.ac.in
 * Interests: Watching movies
-* Special skills: Drawing
-* GitHub: http://Github.com/SubramanyaAT
+* Special skills: Editing 
+* GitHub:http://Github.com/SubramanyaAT
 * LinkedIn:  NA
 
 ***
