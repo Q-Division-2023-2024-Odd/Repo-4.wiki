@@ -12,7 +12,6 @@
 
 
 |Image:||
-![image](https://github.com/Q-Division-2023-2024-Odd/Repo-4/assets/146434424/f56c0e39-8790-4a89-adcf-6ff8d793fbd0)
 
 |------|-----------------------------------------------------|
 |Name:|Subramanya AT|
