@@ -12,6 +12,7 @@
 
 
 |Image:|Your image|
+|------|----------|
 |Name:|Subramanya AT|
 |Address:|Tollnaka Dharwad|
 |Email:|01fe23bcs279@kletech.ac.in|
