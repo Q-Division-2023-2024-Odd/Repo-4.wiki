@@ -42,7 +42,14 @@
 8.Single strand wire
 9.wire stripper
 10.LCD display 
-
-
-
-
+ 
+ ## ## 3.3 Identifying client objectives 
+| Client objectives |
+|-- |
+Precision Component Placement
+Increased Production Speed
+Consistance and Quality Assurance
+Handling of small and delicate components
+Reduced Human labour
+Versatility
+Documentation and Traceability
