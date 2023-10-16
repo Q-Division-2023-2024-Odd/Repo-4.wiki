@@ -53,3 +53,28 @@ Handling of small and delicate components
 Reduced Human labour
 Versatility
 Documentation and Traceability
+
+## ## Problem defination 1.1
+ | problem defination|
+ |-- |
+ >According to the given, Need Statement to build a semiautomatic electronic component cutting bot,Which can cut all type of component and has a feature of cutting the selective component selected by the user. And the machine must be portable.The machine is non rechargable but it is directly connected by power supply and it has a Storage Unit. [OBJECTIVE]                                                                                                                              >The built size of machine is 1ft1ft And weight is about 5Kg which work continuously upto 2hours under Budget of Rs5000. [CONSTRAINT]                                                                                                                                                    >Even the machine can notify the User, As well as it works in all Conditions.[FUNCTION]                                                                                                                                                                                                                                                                                                                                         			
+
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+
