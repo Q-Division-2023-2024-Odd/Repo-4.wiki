@@ -1,5 +1,5 @@
-# Electronic Component Cutting Bot
-#  
+
+#  # Electronic component cutting bot 
 
 An electronic component cutting bot, Its primary purpose is to cut and trim the excess leads or pins of electronic components, such as resistors, capacitors, and integrated circuits, to the desired length.
 
