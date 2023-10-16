@@ -28,9 +28,20 @@
   |   |   |   |   |  
   |   |   |   |   |  
 
-## ## ## 3.2 Survey and requirements 
+## 3.2 Survey and requirements 
 
-
+|Requirements |
+|-- |
+1.Ardino mega 2560+ cable
+2.IR Sensor
+3.DC motor
+4.Servo motor
+5.Radium cutter
+6.12 v adaptor
+7.Resistor box 
+8.Single strand wire
+9.wire stripper
+10.LCD display 
 
 
 
